@@ -1,0 +1,40 @@
+h2{
+    text-align: center;
+    color: khaki;
+    border: 2px;
+    border-style: solid;
+    border-color: black;
+    background-color: rgb(237, 112, 131);
+}
+h4{
+    text-align: right;
+    color: rgb(57, 40, 99);
+    border: 2px solid yellow;
+    
+}
+
+table,th,td{
+    border: 2px solid gray;
+    
+}
+
+image{
+    height: 50px;
+    width: 70px;
+}
+
+.header1{
+    border: 2px solid maroon;
+    background-color: yellowgreen;
+    margin: 20px;
+    padding: 40px;
+}
+
+.class2{
+    border: 3px solid crimson;
+    margin: 10px;
+    padding: 30px;
+    background-color: darkolivegreen;
+    margin-top: 50px;
+    padding-left: 30px;
+}

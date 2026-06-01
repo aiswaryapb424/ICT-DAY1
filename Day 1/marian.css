@@ -1,0 +1,18 @@
+h1{
+    border: 3px;
+    border-style: ridge;
+    border-color: black;
+}
+
+table,th,td{
+    border: 2px solid brown;
+}
+
+image{ 
+    height: 100px;
+    width: 100px;
+}
+
+.class1{
+    border: 3px solid black;
+}
